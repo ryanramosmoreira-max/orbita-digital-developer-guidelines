@@ -1,0 +1,13 @@
+# Segredos
+.env
+.env.*
+*.pem
+*.key
+# Dependências e arquivos gerados
+node_modules/
+.venv/
+dist/
+build/
+.hyperframes/
+*.zip
+.DS_Store

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=1080,height=1920"><title>Órbita Digital — Vídeo de apresentação</title>
+<style>
+@font-face{font-family:Montserrat;font-weight:500;src:url(assets/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:700;src:url(assets/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:800;src:url(assets/montserrat-latin-800-normal.woff2)}
+*{box-sizing:border-box;margin:0}
+body{background:#101B2C;width:1080px;height:1920px;overflow:hidden}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(900px 900px at 50% 42%,#17305a 0,#101B2C 75%);font-family:Montserrat,sans-serif;color:#fff;font-weight:800}
+#bg,.scene,#red{position:absolute;inset:0}
+#red{background:radial-gradient(900px 1000px at 50% 45%,rgba(255,60,80,.26),transparent 75%);opacity:0}
+.scene{visibility:hidden}
+.t{position:absolute;left:90px;width:900px;text-align:center;line-height:1.1;letter-spacing:-.01em}
+.w{display:inline-block;white-space:pre}
+.b{color:#2E97FF;text-shadow:0 0 38px rgba(22,139,255,.75)}
+.r{color:#FF5C6B;text-shadow:0 0 38px rgba(255,77,94,.7)}
+.search{position:absolute;left:110px;top:900px;width:860px;height:140px;border-radius:70px;background:#fff;color:#101B2C;font-size:50px;font-weight:700;display:flex;align-items:center;padding-left:138px;box-shadow:0 0 70px rgba(22,139,255,.55)}
+.search svg{position:absolute;left:46px;top:38px}
+#cur{width:5px;height:60px;background:#168BFF;margin-left:6px}
+.win{position:absolute;left:110px;top:420px;width:860px;height:640px;border-radius:32px;background:#18263D;border:3px solid #2b4168;overflow:hidden}
+.win svg{display:block}
+.pill{position:absolute;padding:0 56px;height:138px;border-radius:69px;background:#FF4D5E;font-size:70px;display:flex;align-items:center;box-shadow:0 0 70px rgba(255,77,94,.75)}
+.li{position:absolute;left:110px;width:860px;height:116px;border-radius:26px;background:#18263D;border:3px solid #2b4168;font-size:48px;font-weight:700;display:flex;align-items:center;padding-left:120px}
+.li i{position:absolute;left:42px;width:40px;height:40px;border-radius:10px;background:#168BFF}
+.li .on{position:absolute;inset:-3px;border-radius:26px;border:4px solid #168BFF;background:rgba(22,139,255,.22);box-shadow:0 0 50px rgba(22,139,255,.55);opacity:0}
+.li span{position:relative}
+.bar{position:absolute;bottom:560px;width:130px;border-radius:26px;background:linear-gradient(#168BFF,rgba(22,139,255,.12));transform-origin:50% 100%}
+.cta{position:absolute;left:230px;top:1290px;width:620px;height:150px;border-radius:75px;background:#168BFF;font-size:60px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 80px rgba(22,139,255,.7)}
+</style></head><body>
+<div id="root" data-composition-id="root" data-start="0" data-duration="35" data-width="1080" data-height="1920">
+<canvas id="bg" width="1080" height="1920"></canvas><div id="red"></div>
+
+<div class="scene" id="s1">
+  <div class="t" id="a1" style="top:560px;font-size:122px">Seu negócio<br><em class="b" style="font-style:normal">é bom.</em></div>
+  <div class="search" id="sb"><svg width="66" height="66" viewBox="0 0 24 24" fill="none" stroke="#168BFF" stroke-width="3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5L21 21"/></svg><span id="typed"></span><div id="cur"></div></div>
+  <div class="t" id="a2" style="top:1120px;font-size:84px">Dá para perceber<br><em class="b" style="font-style:normal">na internet?</em></div>
+</div>
+
+<div class="scene" id="s2">
+  <div class="win" id="bad"><svg width="860" height="640" fill="#2b4168"><rect width="860" height="76" fill="#22344F"/><circle cx="46" cy="38" r="11" fill="#FF4D5E"/><circle cx="82" cy="38" r="11"/><circle cx="118" cy="38" r="11"/><rect x="50" y="130" width="420" height="46" rx="10"/><rect x="50" y="200" width="300" height="30" rx="8"/><rect x="560" y="120" width="250" height="180" rx="16"/><rect x="50" y="360" width="230" height="200" rx="16"/><rect x="300" y="385" width="250" height="200" rx="16"/><rect x="575" y="345" width="230" height="200" rx="16"/></svg>
+  <svg id="spin" width="150" height="150" viewBox="0 0 150 150" style="position:absolute;left:355px;top:255px" fill="none" stroke-width="15" stroke-linecap="round"><circle cx="75" cy="75" r="60" stroke="#101B2C"/><path d="M75 15A60 60 0 0 1 135 75" stroke="#FF4D5E"/></svg></div>
+  <div class="pill" id="p1" style="left:110px;top:860px">lento</div><div class="pill" id="p2" style="left:470px;top:1010px">confuso</div><div class="pill" id="p3" style="left:170px;top:1160px">desatualizado</div>
+  <div class="t" id="b1" style="top:760px;font-size:128px">O cliente<br><em class="r" style="font-style:normal">desiste.</em></div>
+</div>
+
+<div class="scene" id="s3">
+  <svg id="lg" width="560" height="560" viewBox="0 0 192 192" style="position:absolute;left:272px;top:430px;overflow:visible"><defs><mask id="mk" maskUnits="userSpaceOnUse" x="-10" y="20" width="190" height="190"><circle id="mc" cx="80" cy="112" r="63.5" fill="none" stroke="#fff" stroke-width="36" stroke-dasharray="400" stroke-dashoffset="400"/></mask></defs><path mask="url(#mk)" fill="#fff" d="M100 34.54A80 80 0 1 0 157.46 92L122.53 92A47 47 0 1 1 100 69.47Z"/><rect id="x1" x="112" y="40" width="40" height="40" rx="8" fill="#168BFF"/><rect id="x2" x="160" y="8" width="24" height="24" rx="5" fill="#168BFF"/></svg>
+  <div class="t" id="c1" style="left:40px;width:1000px;top:1050px;font-size:102px;letter-spacing:.02em">ÓRBITA DIGITAL</div>
+  <div class="t" id="c2" style="top:1210px;font-size:76px"><em style="font-style:normal">Ideias em</em> <em class="b" style="font-style:normal">soluções</em></div>
+</div>
+
+<div class="scene" id="s4">
+  <div class="win" id="v0" style="top:300px"><svg width="860" height="640"><rect width="860" height="76" fill="#22344F"/><g fill="#A7B2C2"><circle cx="46" cy="38" r="11"/><circle cx="82" cy="38" r="11"/><circle cx="118" cy="38" r="11"/></g><rect class="pt" x="50" y="130" width="400" height="56" rx="12" fill="#fff"/><rect class="pt" x="50" y="206" width="320" height="56" rx="12" fill="#fff"/><rect class="pt" x="50" y="290" width="360" height="22" rx="8" fill="#A7B2C2"/><rect class="pt" x="50" y="350" width="210" height="70" rx="35" fill="#168BFF"/><rect class="pt" x="500" y="124" width="310" height="300" rx="24" fill="#168BFF" opacity=".9"/><path class="pt" d="M520 404L610 270L680 350L720 310L790 404Z" fill="#fff" opacity=".9"/><g fill="#2b4168"><rect class="pt" x="50" y="470" width="236" height="120" rx="18"/><rect class="pt" x="312" y="470" width="236" height="120" rx="18"/><rect class="pt" x="574" y="470" width="236" height="120" rx="18"/></g></svg></div>
+  <div class="win" id="v1" style="top:300px"><svg width="860" height="640"><rect width="860" height="76" fill="#22344F"/><path d="M738 22h14l10 30h38l8-22h-52M768 62a3 3 0 1 0 .1 0M794 62a3 3 0 1 0 .1 0" stroke="#fff" stroke-width="5" fill="none"/><rect x="50" y="24" width="200" height="28" rx="14" fill="#A7B2C2"/><g id="shop"></g></svg></div>
+  <div class="win" id="v2" style="top:300px"><svg width="860" height="640"><rect width="190" height="640" fill="#22344F"/><rect x="40" y="50" width="60" height="60" rx="14" fill="#168BFF"/><g fill="#A7B2C2" opacity=".7"><rect x="40" y="160" width="110" height="20" rx="8"/><rect x="40" y="215" width="90" height="20" rx="8"/><rect x="40" y="270" width="110" height="20" rx="8"/><rect x="40" y="325" width="80" height="20" rx="8"/></g><g id="dash"></g><path id="ln" d="M240 520L340 440L440 470L540 350L640 390L800 250" transform="translate(0 40)" fill="none" stroke="#168BFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="720" stroke-dashoffset="720"/></svg></div>
+  <div class="win" id="v3" style="top:300px"><svg width="860" height="640"><g stroke="#168BFF" stroke-width="7" fill="none" stroke-dasharray="16 14"><path class="fl" d="M430 320L170 160"/><path class="fl" d="M430 320L690 160"/><path class="fl" d="M430 320L170 490"/><path class="fl" d="M430 320L690 490"/></g><g><circle class="nd" cx="170" cy="160" r="72" fill="#22344F" stroke="#A7B2C2" stroke-width="5"/><circle class="nd" cx="690" cy="160" r="72" fill="#22344F" stroke="#A7B2C2" stroke-width="5"/><circle class="nd" cx="170" cy="490" r="72" fill="#22344F" stroke="#A7B2C2" stroke-width="5"/><circle class="nd" cx="690" cy="490" r="72" fill="#22344F" stroke="#A7B2C2" stroke-width="5"/></g><g stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M136 138h68a8 8 0 0 1 8 8v30a8 8 0 0 1-8 8h-36l-20 18v-18h-12a8 8 0 0 1-8-8v-30a8 8 0 0 1 8-8z"/><path d="M654 134h72v54h-72zM654 136l36 30l36-30"/><path d="M138 462h64v60h-64zM138 482h64M156 452v16M184 452v16"/><path d="M658 518v-22M682 518v-42M706 518v-30M730 518v-60"/></g><rect id="core" x="340" y="230" width="180" height="180" rx="42" fill="#168BFF"/><path d="M430 262L446 304L488 320L446 336L430 378L414 336L372 320L414 304Z" fill="#fff"/></svg></div>
+  <div class="li" id="l0" style="top:1000px"><div class="on"></div><i></i><span>Sites</span></div><div class="li" id="l1" style="top:1136px"><div class="on"></div><i></i><span>Lojas virtuais</span></div><div class="li" id="l2" style="top:1272px"><div class="on"></div><i></i><span>Sistemas personalizados</span></div><div class="li" id="l3" style="top:1408px"><div class="on"></div><i></i><span>Automações inteligentes</span></div>
+</div>
+
+<div class="scene" id="s5">
+  <div class="t" id="d1" style="top:400px;font-size:112px">Para sua<br>empresa<br><em class="b" style="font-style:normal">crescer</em></div>
+  <div class="t" id="d2" style="top:790px;font-size:84px"><em style="font-style:normal">e se</em> <em class="b" style="font-style:normal">destacar.</em></div>
+  <div class="bar" style="left:125px;height:110px"></div><div class="bar" style="left:300px;height:180px"></div><div class="bar" style="left:475px;height:250px"></div><div class="bar" style="left:650px;height:330px"></div><div class="bar" style="left:825px;height:420px"></div>
+</div>
+
+<div class="scene" id="s6">
+  <svg id="le" width="440" height="440" viewBox="0 0 192 192" style="position:absolute;left:329px;top:400px;overflow:visible"><path fill="#fff" d="M100 34.54A80 80 0 1 0 157.46 92L122.53 92A47 47 0 1 1 100 69.47Z"/><rect class="ep" x="112" y="40" width="40" height="40" rx="8" fill="#168BFF"/><rect class="ep" x="160" y="8" width="24" height="24" rx="5" fill="#168BFF"/></svg>
+  <div class="t" id="e1" style="left:40px;width:1000px;top:890px;font-size:102px;letter-spacing:.02em">ÓRBITA DIGITAL</div>
+  <div class="t" id="e2" style="top:1050px;font-size:62px;font-weight:700"><em style="font-style:normal">Tecnologia que</em><br><em class="b" style="font-style:normal">transforma negócios.</em></div>
+  <div class="cta" id="e3">Link na bio</div>
+</div>
+<audio id="au" src="assets/narracao-trilha.m4a" data-start="0" data-duration="35" data-volume="1"></audio>
+</div>
+<script src="assets/gsap.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),NS="http://www.w3.org/2000/svg";
+const add=(g,h)=>{const d=new DOMParser().parseFromString(`<svg xmlns="${NS}">${h}</svg>`,"image/svg+xml");[...d.documentElement.childNodes].forEach(n=>$(g).appendChild(document.importNode(n,true)))};
+let h="";for(let i=0;i<6;i++){const x=50+(i%3)*262,y=112+(i/3|0)*262;h+=`<g class="pr"><rect x="${x}" y="${y}" width="236" height="238" rx="20" fill="#22344F"/><rect x="${x+18}" y="${y+18}" width="200" height="116" rx="14" fill="${i%2?'#A7B2C2':'#fff'}"/><rect x="${x+18}" y="${y+152}" width="120" height="16" rx="8" fill="#A7B2C2"/><rect x="${x+18}" y="${y+184}" width="200" height="38" rx="19" fill="#168BFF"/></g>`}add("#shop",h);
+h="";for(let i=0;i<3;i++)h+=`<g class="db"><rect x="${230+i*200}" y="50" width="180" height="140" rx="20" fill="#22344F"/><rect x="${252+i*200}" y="76" width="80" height="16" rx="8" fill="#A7B2C2"/><rect x="${252+i*200}" y="116" width="${130-i*18}" height="40" rx="10" fill="${i==1?'#168BFF':'#fff'}"/></g>`;h+=`<g class="db"><rect x="230" y="220" width="580" height="370" rx="20" fill="#22344F"/></g>`;add("#dash",h);
+// quebra os textos em palavras
+document.querySelectorAll(".t").forEach(t=>{const w=document.createTreeWalker(t,4),a=[];while(w.nextNode())a.push(w.currentNode);a.forEach(n=>{const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(p=>{if(!p)return;if(/^\s+$/.test(p)){f.append(" ");return}const s=document.createElement("span");s.className="w";s.textContent=p;f.append(s)});n.replaceWith(f)})});
+const tl=gsap.timeline({paused:true});
+const S=(id,a,b)=>{tl.set(id,{visibility:"visible"},a);if(b){tl.to(id,{scale:1.12,opacity:0,filter:"blur(14px)",duration:.28,ease:"power2.in"},b-.28);tl.set(id,{visibility:"hidden"},b)}};
+const W=(id,a,g=.09)=>tl.fromTo(id+" .w",{y:90,opacity:0,filter:"blur(16px)",scale:.85},{y:0,opacity:1,filter:"blur(0px)",scale:1,duration:.5,stagger:g,ease:"back.out(1.6)"},a);
+// 1 gancho
+S("#s1",0,5.4);W("#a1",.3,.16);
+tl.to("#a1",{y:-170,scale:.8,duration:.5,ease:"power3.inOut"},1.6);
+tl.fromTo("#sb",{scaleX:.1,opacity:0},{scaleX:1,opacity:1,duration:.5,ease:"expo.out"},1.75);
+const q="Sua empresa no Google";for(let i=1;i<=q.length;i++)tl.set("#typed",{textContent:q.slice(0,i)},2.1+i*.055);
+for(let i=0;i<8;i++)tl.set("#cur",{opacity:i%2},3.4+i*.25);
+W("#a2",3.55);
+// 2 problema
+S("#s2",5.3,10.85);
+tl.to("#red",{opacity:1,duration:.4},5.3).to("#red",{opacity:0,duration:.4},10.55);
+tl.fromTo("#bad",{y:200,opacity:0,rotation:-3},{y:0,opacity:1,rotation:-1.5,duration:.4,ease:"back.out(1.5)"},5.3);
+tl.fromTo("#spin",{rotation:0},{rotation:1100,duration:3.6,ease:"none",transformOrigin:"50% 50%"},5.3);
+[["#p1",5.86],["#p2",6.52],["#p3",7.55]].forEach(([p,a],i)=>{tl.fromTo(p,{scale:.2,opacity:0,rotation:-14},{scale:1,opacity:1,rotation:[-4,3,-2][i],duration:.38,ease:"back.out(2.4)"},a);
+ [18,-14,8,0].forEach((x,k)=>tl.to("#bad",{x,duration:.045,ease:"none"},a+k*.045))});
+tl.to(["#p1","#p2","#p3","#bad"],{y:500,scale:.6,opacity:0,duration:.3,stagger:.03,ease:"power3.in"},8.55);
+W("#b1",8.88,.15);
+// 3 virada
+S("#s3",10.75,14.62);
+tl.fromTo("#x1",{x:-190,y:260,rotation:-200,scale:.3,opacity:0,transformOrigin:"50% 50%"},{x:0,y:0,rotation:0,scale:1,opacity:1,duration:.7,ease:"power3.out"},10.8);
+tl.fromTo("#x2",{x:170,y:-160,rotation:200,scale:.3,opacity:0,transformOrigin:"50% 50%"},{x:0,y:0,rotation:0,scale:1,opacity:1,duration:.8,ease:"power3.out"},10.85);
+tl.to("#mc",{strokeDashoffset:0,duration:.8,ease:"power2.inOut"},10.85);
+W("#c1",11.15,.12);W("#c2",12.95,.1);
+tl.to("#lg",{y:-24,duration:3.2,ease:"sine.inOut"},11.4);
+// 4 serviços
+S("#s4",14.5,20.75);
+const A=[14.62,15.49,16.79,18.66];
+A.forEach((a,i)=>{tl.fromTo("#v"+i,{x:i?700:0,y:i?0:160,opacity:0,scale:.8,rotation:i?6:0},{x:0,y:0,opacity:1,scale:1,rotation:0,duration:.42,ease:"expo.out"},a);
+ if(i<3)tl.to("#v"+i,{x:-700,opacity:0,scale:.8,rotation:-6,duration:.32,ease:"power3.in"},A[i+1]-.12);
+ tl.fromTo("#l"+i,{x:-160,opacity:0},{x:0,opacity:1,duration:.4,ease:"back.out(1.6)"},a);
+ tl.to("#l"+i+" .on",{opacity:1,duration:.2},a+.05);if(i<3)tl.to("#l"+i+" .on",{opacity:0,duration:.25},A[i+1])});
+tl.from("#v0 .pt",{scale:0,opacity:0,transformOrigin:"0% 50%",duration:.3,stagger:.035,ease:"power3.out"},14.68);
+tl.from(".pr",{scale:.5,opacity:0,transformOrigin:"50% 50%",duration:.32,stagger:.06,ease:"back.out(1.8)"},15.58);
+tl.from(".db",{y:60,opacity:0,duration:.35,stagger:.08,ease:"power3.out"},16.9);
+tl.to("#ln",{strokeDashoffset:0,duration:.9,ease:"power2.inOut"},17.2);
+tl.from(".nd",{scale:0,transformOrigin:"50% 50%",duration:.4,stagger:.08,ease:"back.out(2)"},18.8);
+tl.fromTo(".fl",{strokeDashoffset:0},{strokeDashoffset:150,duration:2,ease:"none"},18.7);
+// 5 benefício
+S("#s5",20.65,24.9);W("#d1",20.85,.14);W("#d2",22.95,.12);
+tl.from(".bar",{scaleY:0,duration:.7,stagger:.16,ease:"expo.out"},21.2);
+tl.to(".bar",{y:-14,duration:.9,stagger:.1,ease:"sine.inOut"},22.9);
+// 6 assinatura
+S("#s6",24.8);
+tl.fromTo("#le",{scale:.3,opacity:0,rotation:-60},{scale:1,opacity:1,rotation:0,duration:.7,ease:"back.out(1.5)"},24.85);
+W("#e1",25.1,.14);W("#e2",26.42,.1);
+tl.fromTo("#e3",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.5,ease:"back.out(2)"},28.75);
+for(let i=0;i<4;i++)tl.to("#e3",{scale:1.06,duration:.45,yoyo:true,repeat:1,ease:"sine.inOut"},29.4+i*.95);
+tl.to("#le",{y:-16,duration:3.5,ease:"sine.inOut",yoyo:true,repeat:1},25.8);
+// fundo determinístico
+const c=$("#bg").getContext("2d");let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+const P=Array.from({length:58},()=>({x:R()*1240,y:R()*2080,vx:(R()-.5)*44,vy:-14-R()*34,r:1.6+R()*3.6,p:R()*6}));
+const mod=(a,n)=>((a%n)+n)%n;
+function draw(t){c.clearRect(0,0,1080,1920);const red=t>5.3&&t<10.6;const col=red?"255,92,107":"46,151,255";
+ c.lineWidth=2;[300,440,600,780,980].forEach((r,i)=>{c.strokeStyle=`rgba(${col},${.13-i*.015})`;c.beginPath();c.arc(540,760,r,0,7);c.stroke();const a=t*(.5-i*.07)+i*2;c.fillStyle=`rgba(${col},.75)`;c.beginPath();c.arc(540+Math.cos(a)*r,760+Math.sin(a)*r,6,0,7);c.fill()});
+ const q=P.map(p=>[mod(p.x+p.vx*t,1240)-80,mod(p.y+p.vy*t,2080)-80,p]);
+ for(let i=0;i<q.length;i++){for(let j=i+1;j<q.length;j++){const d=Math.hypot(q[i][0]-q[j][0],q[i][1]-q[j][1]);if(d<210){c.strokeStyle=`rgba(${col},${.24*(1-d/210)})`;c.beginPath();c.moveTo(q[i][0],q[i][1]);c.lineTo(q[j][0],q[j][1]);c.stroke()}}
+ const [x,y,p]=q[i];c.fillStyle=`rgba(${col},${.45+.35*Math.sin(t*2+p.p)})`;c.beginPath();c.arc(x,y,p.r,0,7);c.fill()}}
+const o={t:0};tl.fromTo(o,{t:0},{t:33.5,duration:33.5,ease:"none",onUpdate:()=>draw(o.t)},0);draw(0);
+// Sincronia: [tempo na narração, tempo na animação]. Ao trocar a voz, ajuste só esta tabela.
+const SYNC=[[0,0],[1.59,1.77],[5.47,5.46],[5.9,5.86],[6.66,6.52],[7.5,7.55],[8.85,8.84],[10.48,10.95],[14.83,14.68],[15.68,15.49],[17.31,16.79],[19.5,18.66],[21.61,20.83],[24.4,22.95],[26.06,24.95],[27.38,26.42],[30.11,28.9],[35,33.5]];
+const master=gsap.timeline({paused:true});tl.paused(true);
+for(let i=1;i<SYNC.length;i++){const [a0,b0]=SYNC[i-1],[a1,b1]=SYNC[i];master.fromTo(tl,{time:b0},{time:b1,duration:a1-a0,ease:"none",immediateRender:false},a0)}
+window.__timelines=window.__timelines||{};window.__timelines.root=master;
+</script></body></html>
